@@ -2,7 +2,7 @@
 name: monthly-activity-report
 description: Generate a polished monthly activity report (.docx) from Azure DevOps and Trello CSV exports, automatically de-duplicating overlapping work items. Use when the user wants a monthly activity / status report built from Azure DevOps and/or Trello exports.
 version: 0.1.0
-author: "@SahveliKarahan"
+author: "@mertcano"
 platforms: [linux, macos, windows]
 metadata:
   hermes:
