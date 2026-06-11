@@ -1,0 +1,14 @@
+# Test / generated outputs — keep real data and run artifacts out of the repo
+merged.csv
+report.docx
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

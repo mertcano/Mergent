@@ -1,0 +1,6 @@
+ID,Title,Assigned To,State,Iteration Path,Changed Date
+1001,Login screen bug fix,Ali Yilmaz,Done,Project-A\Sprint 12,2026-05-04
+1002,Add pivot table to report module,Ayse Demir,Done,Project-A\Sprint 12,2026-05-09
+1003,User authorization refactor,Mehmet Kaya,In Progress,Project-A\Sprint 13,2026-05-21
+1004,API rate limit configuration,Ali Yilmaz,Done,Project-B\Sprint 12,2026-05-14
+1005,Database backup automation,Zeynep Sahin,Done,Project-B\Sprint 13,2026-05-27
